@@ -1,0 +1,4 @@
+Pikkka,85.0,3
+Tamiya R35 GTR,60.0,18
+Godzilla,260.0,6
+Godzilla 100,100.0,4

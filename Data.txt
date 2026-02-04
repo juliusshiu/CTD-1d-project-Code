@@ -1,0 +1,7 @@
+abcd,ABC12345678!,Nicholas Djohan,900.0,0,0,True
+
+Juliusshiu123,Juliusshiu123@,julius shiu,0,0,0,True
+Juliusshiu1234,Juliusshiu123@,Julius Shiu,0,0,0,True
+SimplyLovely,1234M@x1234,Max Verstappen,0,0,0,True
+
+Admin,@dm!ni5stator,Shop Admin,100.0,0,0,True

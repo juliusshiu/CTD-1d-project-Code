@@ -1,0 +1,28 @@
+def load_items_from_file(file_path):
+    items = []
+    with open(file_path, 'r') as file:
+        for line in file:
+            name, price, quantity = line.strip().split(',')
+            items.append({
+                "name": name,
+                "price": float(price),
+                "quantity": int(quantity)
+            })
+    return items
+
+item_list = 'items.txt'
+items=load_items_from_file(item_list)
+found=False
+
+item_name= "a"
+item_price=111.00
+item_quantity=1
+for item in items:
+    if item['name'].lower() == item_name.lower() and item['price']==item_price:
+        item['quantity'] += item_quantity
+        found = True
+        break
+if found == False:
+    items.append({"name": item_name, "price": item_price, "qty": item_quantity})
+
+print(items)
